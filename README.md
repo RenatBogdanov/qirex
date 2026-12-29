@@ -1,16 +1,14 @@
-# QIREX — Power Without Apology
+# QIREX — The Beast from the East
 
-An unofficial, non-commercial WipEout fan concept presenting Qirex as an aggressive anti-gravity racing manufacturer.
+An unofficial, non-commercial WipEout fan archive focused on Qirex.
 
 ## Website
 
-The site is a static HTML/CSS/JavaScript project. It includes:
-- Qirex brand identity and corporate doctrine
-- Interactive fleet selector with three original fan concepts
-- Clickable engineering schematic
-- Pilot recruitment presentation
-- Front-end-only application form simulation
-- Responsive mobile navigation and layout
+The static HTML/CSS/JavaScript site presents:
+- Qirex team identity and visual language
+- Real Qirex Speed and Qirex Prototype in-game model references
+- An accessible model selector
+- An archive of primary sources, image credits and the official FX350 reference
 
 ## Run locally
 
@@ -18,12 +16,12 @@ Open `index.html` in a browser. No build step or package installation is require
 
 ## Publish with GitHub Pages
 
-A deployment workflow is included at `.github/workflows/pages.yml`.
+The repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`.
 
-In the repository, open **Settings → Pages**, choose **GitHub Actions** as the publishing source, then run the workflow from the **Actions** tab or push a new commit to `main`.
+## Visual assets and credits
+
+The HD / 2048 Qirex logo is credited to ollite20 via awesome-wipeout under CC BY-NC 3.0. The game renders are loaded from Wipeout Central / Fandom and remain the property of their respective rights-holders. See [ASSET-CREDITS.md](ASSET-CREDITS.md) for sources and licence notes.
 
 ## Disclaimer
 
-This is an unofficial fan-made concept. Qirex and WipEout are properties of their respective rights-holders. The fictional copy, diagrams, illustrations, model descriptions and performance profiles are original interpretations and are not official technical data. This project is not affiliated with or endorsed by Sony or the WipEout rights-holders.
-
-The enquiry form is a local demonstration only. It does not transmit or store personal information on a server.
+Qirex, WipEout and all related names, logos and game assets are properties of their respective rights-holders. This is an unofficial, non-commercial fan project and is not affiliated with or endorsed by Sony Interactive Entertainment or Studio Liverpool. No ownership of third-party imagery is claimed.
