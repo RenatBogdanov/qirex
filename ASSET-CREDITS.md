@@ -10,7 +10,7 @@ This is an unofficial, non-commercial WipEout fan archive. It is not affiliated 
 
 ## Game renders
 
-- [Qirex Speed](https://wipeout.fandom.com/wiki/Qirex_Speed) — WipEout Central / Fandom.
+- [Qirex Speed](https://wipeout.fandom.com/wiki/Qirex_Speed) — WipEout Central / Fandom. Image served from the canonical static.wikia.nocookie.net asset host.
 - [Qirex Prototype](https://wipeout.fandom.com/wiki/Qirex_Prototype) — WipEout Central / Fandom.
 - These images are loaded from their existing external host; they are not stored in this repository. The underlying WipEout game imagery remains the property of its respective rights-holders. No licence or ownership is claimed by this fan project.
 
