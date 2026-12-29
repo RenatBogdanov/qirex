@@ -29,14 +29,14 @@
 
   const models = {
     prototype: {
-      src: 'https://vignette.wikia.nocookie.net/wipeout/images/1/16/Qirex_Prototype.png/revision/latest?cb=20170622135627',
+      src: 'https://static.wikia.nocookie.net/wipeout/images/1/16/Qirex_Prototype.png/revision/latest?cb=20170622135627',
       alt: 'Qirex Prototype in-game model from WipEout 2048, with a dark carbon-fibre finish',
       edition: 'WIPEOUT 2048 / PROTOTYPE',
       caption: 'QIREX PROTOTYPE',
       description: 'A dark, stripped-back frame with a compact profile and visible hardpoints.'
     },
     speed: {
-      src: 'https://vignette.wikia.nocookie.net/wipeout/images/f/f6/Qirex_Speed.png/revision/latest?cb=20170622135459',
+      src: 'https://static.wikia.nocookie.net/wipeout/images/f/f6/Qirex_Speed.png/revision/latest?cb=20170622135459',
       alt: 'Qirex Speed anti-gravity craft from WipEout 2048, shown in purple and white livery',
       edition: 'WIPEOUT 2048 / SPEED',
       caption: 'QIREX SPEED',
